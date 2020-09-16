@@ -7,5 +7,5 @@ There will be a total of 4 pages in the wiki. Page 1, is the one you are viewing
 
 I will be trying my best to keep this wiki as updated as possible.
 
-- CEO of Africa#8147/debug420
+by CEO of Africa#8147/debug420
 
